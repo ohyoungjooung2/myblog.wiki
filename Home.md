@@ -1,6 +1,6 @@
 ``Welcome to the myblog wiki!
 ![](https://github.com/ohyoungjooung2/myblog/blob/master/myblog.png?raw=true)
-
+![](https://github.com/ohyoungjooung2/myblog/blob/master/myblog2.png?raw=true)
 * Deployment: 
 #We need root and rails account. Here is rails account is whatsup.
 #Env is ubuntu14.04 apache and mysql.
